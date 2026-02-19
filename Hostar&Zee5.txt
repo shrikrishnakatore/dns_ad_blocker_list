@@ -1,0 +1,76 @@
+﻿# --- Disney+ Hotstar Ad & Tracking Domains ---
+
+
+0.0.0.0 brands.hotstar.com
+
+
+0.0.0.0 campaigns.hotstar.com
+
+
+0.0.0.0 hotstar.ads.target.com
+
+
+0.0.0.0 ads.hotstar.com
+
+
+0.0.0.0 dssott.com
+
+
+0.0.0.0 dssedge.com
+
+
+0.0.0.0 omtrdc.net
+
+
+0.0.0.0 demdex.net
+
+
+0.0.0.0 scorecardresearch.com
+
+
+0.0.0.0 conviva.com
+
+
+# --- ZEE5 Ad & Tracking Domains ---
+
+
+0.0.0.0 zee5adworld.com
+
+
+0.0.0.0 adsmanager.zee5.com
+
+
+0.0.0.0 tv.zee5.com
+
+
+0.0.0.0 doubleclick.net
+
+
+0.0.0.0 googleads.g.doubleclick.net
+
+
+0.0.0.0 mgid.com
+
+
+0.0.0.0 moengage.com
+
+
+0.0.0.0 appsflyer.com
+
+
+0.0.0.0 adj.st
+
+
+0.0.0.0 branch.io
+
+
+# --- Common Video Ad Delivery/CDNs ---
+
+
+0.0.0.0 akamaized.net
+
+
+0.0.0.0 edgecastcdn.net
+
+
+0.0.0.0 cloudfront.net
